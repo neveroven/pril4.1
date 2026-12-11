@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:pril4._1"
         mc:Ignorable="d"
         Title="MainWindow" Height="528" Width="370">
-    <Grid>
+    <Grid Background="#FFEACECE">
         <Button Content="Войти" HorizontalAlignment="Left" Margin="132,412,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Height="40" Width="88" Click="Button_Click">
             <Button.RenderTransform>
                 <TransformGroup>

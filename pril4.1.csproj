@@ -27,4 +27,10 @@
     <Resource Include="4.png" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Test_Scenario.md">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+  </ItemGroup>
+
 </Project>
